@@ -28,9 +28,6 @@ public class InventoryComponent implements IComponent {
 	}
 
 	public void setMaxWeight(float maxWeight) {
-		if (maxWeight <= 10.0f) {
-			this.maxWeight = maxWeight;
-		}
-
+		this.maxWeight = maxWeight;
 	}
 }
