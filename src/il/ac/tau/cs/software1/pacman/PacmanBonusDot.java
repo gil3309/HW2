@@ -4,6 +4,9 @@ import il.ac.tau.cs.software1.components.*;
 
 public class PacmanBonusDot extends PacmanBonus {
 
+	private final float weight = 1.0f;
+	private final float price = 12.0f;
+
 	public PacmanBonusDot(PacmanGridComponent initialPosition) {
 		super(initialPosition);
 		this.imageComponent = new ImageComponent("bonus-dot");
@@ -14,13 +17,11 @@ public class PacmanBonusDot extends PacmanBonus {
 
 	@Override
 	public float getWeight() {
-		// TODO: implement
-		return 0.f;
+		return weight;
 	}
 
 	@Override
 	public float getPrice() {
-		// TODO: implement
-		return 0.f;
+		return price;
 	}
 }

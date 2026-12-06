@@ -9,6 +9,7 @@ public class NaiveInventory implements Inventory {
 	private Collectible[] collectibles = new Collectible[INITIAL_CAPACITY];
 	private int count = 0;
 
+	
 	public NaiveInventory() {}
 
 	@Override
